@@ -1,0 +1,110 @@
+/* colores base de la pagina */
+:root {
+  --color-fondo: #fdf2f8;
+  --color-principal: #c4a1e6;
+  --color-secundario: #f9c6dd;
+  --color-disponible: #a8e6b4;
+  --color-prestado: #f5a3a3;
+  --color-hover: #ff3fa4;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: var(--color-fondo);
+  line-height: 1.5;
+}
+
+/* barra de arriba, el z-index es para que las tarjetas no pasen por encima (si no, al hacer scroll se ve horrible) */
+.cabecera {
+  background-color: var(--color-principal);
+  position: sticky;
+  z-index: 1;
+  top: 0;
+  padding: 1rem;
+}
+
+.indice {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.indice a:hover {
+  color: var(--color-hover);
+}
+
+.indice a:focus {
+  color: var(--color-hover);
+}
+
+.seccion {
+  width: 90%;
+  max-width: 70rem;
+  margin: 1rem auto;
+}
+
+.estadisticas {
+  width: 90%;
+  max-width: 70rem;
+  margin: 1rem auto;
+  padding: 1rem;
+  background-color: var(--color-secundario);
+  border-radius: 1rem;
+}
+
+.seccion h2 {
+  font-size: 1.5rem;
+}
+
+.tarjetas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.tarjeta {
+  width: 30%;
+  position: relative;
+  padding: 1rem;
+  border: 2px solid var(--color-principal);
+  border-radius: 1rem;
+  background-color: var(--color-secundario);
+}
+
+.tarjeta:nth-child(even) {
+  background-color: var(--color-fondo);
+}
+
+.tarjeta.disponible {
+  border-color: var(--color-disponible);
+}
+
+/* el padding de arriba es para que la etiqueta no tape el titulo */
+.tarjeta.prestado {
+  border-color: var(--color-prestado);
+  padding-top: 2.5rem;
+}
+
+.tarjeta h3 {
+  font-size: 1.25rem;
+}
+
+.tarjeta .autor {
+  font-size: 1rem;
+}
+
+.tarjeta .datos {
+  font-size: 0.875rem;
+}
+
+.etiqueta {
+  background-color: var(--color-prestado);
+  position: absolute;
+  right: 0;
+  top: 0;
+  padding: 0.25rem 0.75rem;
+}
