@@ -6,9 +6,9 @@ Página que enseña el catálogo de una biblioteca en varias vistas: completo, d
 
 ![Aplicación](img/captura-app.png)
 
-![Consola con console.table y simulación de préstamos](img/captura-consola.png)
+![Consola con console.table y simulación de préstamos](img/captura-consola.PNG)
 
-![Validador del W3C sin errores](img/captura-w3c.png)
+![Validador del W3C sin errores](img/captura-w3c.PNG)
 
 ## Arquitectura
 
